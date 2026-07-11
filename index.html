@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f1e6" />
+    <meta name="description" content="壽司同好研究所：整理台灣壽司郎官方情報、南京三民附近門市，以及可愛的模擬點餐遊戲。" />
+    <meta property="og:title" content="壽司同好研究所" />
+    <meta property="og:description" content="最新壽司情報、附近門市與可愛點餐遊戲，一次開動。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sphinx168.github.io/sushi-fan-lab/" />
+    <meta property="og:image" content="https://sphinx168.github.io/sushi-fan-lab/assets/favicon.png" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <title>壽司同好研究所｜情報、門市與點餐遊戲</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要內容</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="壽司同好研究所首頁">
+        <img src="assets/sushi-salmon.webp" alt="" width="52" height="52" />
+        <span><strong>壽司同好</strong><small>研究所</small></span>
+      </a>
+      <nav class="site-nav" aria-label="主要導覽">
+        <a href="#updates">最新情報</a>
+        <a href="#nearby">附近門市</a>
+        <a class="nav-game" href="#game">開始點餐</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">SUSHI FAN LAB · TAIPEI</p>
+          <h1 id="hero-title">把今天的<br /><em>壽司情報</em><br />轉到你面前。</h1>
+          <p class="hero-lead">為壽司狂熱者整理的非官方基地。先看台灣最新活動、找到南京三民附近門市，再玩一輪可愛點餐遊戲。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#updates">看看新情報 <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#game">直接玩遊戲 <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="fan-note">非官方粉絲創作，與台灣壽司郎無合作或隸屬關係。</p>
+        </div>
+
+        <div class="hero-visual" aria-label="四款可愛壽司角色">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <img class="hero-sushi hero-salmon" src="assets/sushi-salmon.webp" alt="可愛鮭魚壽司角色" width="512" height="512" />
+          <img class="hero-sushi hero-tuna" src="assets/sushi-tuna.webp" alt="可愛鮪魚壽司角色" width="512" height="512" />
+          <img class="hero-sushi hero-shrimp" src="assets/sushi-shrimp.webp" alt="可愛鮮蝦壽司角色" width="512" height="512" />
+          <img class="hero-sushi hero-tamago" src="assets/sushi-tamago.webp" alt="可愛玉子壽司角色" width="512" height="512" />
+          <span class="hero-stamp" aria-hidden="true">今日も<br />おいしい</span>
+        </div>
+      </section>
+
+      <section class="section updates-section" id="updates" aria-labelledby="updates-title">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">LATEST NOTES</p>
+            <h2 id="updates-title">最近有什麼<br />值得期待？</h2>
+          </div>
+          <div class="section-aside">
+            <p>只整理官方公開資訊，摘要不取代活動原文。出發前記得再到官方頁確認供應狀況。</p>
+            <p class="checked-date">資料查核：<time id="checked-at"></time></p>
+          </div>
+        </div>
+        <div class="updates-grid" id="updates-grid"></div>
+      </section>
+
+      <section class="section nearby-section" id="nearby" aria-labelledby="nearby-title">
+        <div class="nearby-visual" aria-hidden="true">
+          <span class="map-line line-a"></span>
+          <span class="map-line line-b"></span>
+          <span class="map-line line-c"></span>
+          <span class="station station-origin">南京三民</span>
+          <span class="station station-store">永春店</span>
+          <img src="assets/sushi-tamago.webp" alt="" width="512" height="512" />
+          <span class="map-caption">NEAR NANJING SANMIN</span>
+        </div>
+        <div class="nearby-copy">
+          <p class="eyebrow">NEARBY PICK</p>
+          <h2 id="nearby-title">下班後，<br />往這一站。</h2>
+          <p class="nearby-description">以南京三民生活圈為出發點，我們先推薦交通清楚、鄰近捷運的台北永春店。</p>
+          <dl class="store-facts" id="store-facts"></dl>
+          <div class="store-actions">
+            <a class="button button-primary" id="store-source" href="#" target="_blank" rel="noopener noreferrer">查看官方門市頁 <span aria-hidden="true">↗</span></a>
+            <a class="text-link" id="store-directions" href="#" target="_blank" rel="noopener noreferrer">開啟導航 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="store-caveat">營業時間與候位情況可能變動，請以官方資訊為準。</p>
+        </div>
+      </section>
+
+      <section class="section game-section" id="game" aria-labelledby="game-title">
+        <div class="game-heading">
+          <div>
+            <p class="eyebrow">SUSHI EXPRESS</p>
+            <h2 id="game-title">你的專屬<br />壽司列車。</h2>
+          </div>
+          <p>挑選最多五盤，確認訂單，然後看著它們搭上專屬列車抵達桌邊。</p>
+        </div>
+
+        <div class="game-layout">
+          <section class="game-card menu-panel" aria-labelledby="menu-title">
+            <div class="panel-heading">
+              <span>01</span>
+              <h3 id="menu-title">選擇壽司</h3>
+              <small>每次最多 5 盤</small>
+            </div>
+            <div class="menu-grid" id="menu-grid"></div>
+          </section>
+
+          <section class="game-card order-panel" aria-labelledby="order-title">
+            <div class="panel-heading">
+              <span>02</span>
+              <h3 id="order-title">確認訂單</h3>
+              <small class="plate-count" id="plate-count" aria-live="polite">0 / 5 盤</small>
+            </div>
+            <div class="order-list" id="order-list">
+              <p class="empty-state">還沒有餐點，先挑一盤吧。</p>
+            </div>
+            <div class="order-footer">
+              <p>模擬合計<strong id="order-total">NT$ 0</strong></p>
+              <button class="submit-order" id="submit-order" type="button" disabled>送出訂單 <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+        </div>
+
+        <section class="delivery-card" aria-labelledby="delivery-title">
+          <div class="panel-heading delivery-heading">
+            <span>03</span>
+            <h3 id="delivery-title">專屬輸送帶</h3>
+            <small class="delivery-status" id="delivery-status" role="status" aria-live="polite">等待點餐</small>
+          </div>
+          <div class="conveyor" id="conveyor" aria-label="壽司輸送帶動畫">
+            <div class="rail-lines" aria-hidden="true"></div>
+            <div class="train" id="train" aria-hidden="true">
+              <div class="train-light"></div>
+              <div class="train-tray" id="train-tray"></div>
+            </div>
+            <div class="table-stop" aria-hidden="true"><span>YOUR<br />TABLE</span></div>
+          </div>
+          <div class="arrival" id="arrival" hidden>
+            <p>叮咚！餐點已送達</p>
+            <h3>趁新鮮，開動吧。</h3>
+            <div class="arrival-plates" id="arrival-plates"></div>
+            <button class="button button-primary order-again" id="order-again" type="button">再點一輪</button>
+          </div>
+        </section>
+      </section>
+
+      <section class="closing" aria-labelledby="closing-title">
+        <img src="assets/sushi-shrimp.webp" alt="可愛鮮蝦壽司角色" width="512" height="512" />
+        <p class="eyebrow">SEE YOU NEXT PLATE</p>
+        <h2 id="closing-title">情報看完了，<br />下一盤見。</h2>
+        <a class="button button-dark" href="https://www.sushiro.com.tw/" target="_blank" rel="noopener noreferrer">前往台灣壽司郎官方網站 <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>壽司同好研究所</strong>
+        <p>非官方粉絲創作，與台灣壽司郎無合作或隸屬關係。</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.sushiro.com.tw/Announcement/List" target="_blank" rel="noopener noreferrer">官方最新消息</a>
+        <a href="https://www.sushiro.com.tw/Shop" target="_blank" rel="noopener noreferrer">官方店鋪一覽</a>
+        <a href="#top">回到頂端 ↑</a>
+      </div>
+      <p class="copyright">Fan-made with appetite · <span id="current-year"></span></p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="content.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
